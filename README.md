@@ -1,7 +1,8 @@
-# Open-source firmware on a battery camera (Thingino on the CG721)
+# An open-source battery camera
 
-**The camera sleeps, wakes on motion and records, with no vendor cloud —
-to our knowledge, the first battery camera running Thingino.**
+**It sleeps, wakes on motion and records, with no vendor cloud.
+Built with Thingino on the CG721 — to our knowledge, the first battery
+camera running open-source firmware.**
 
 Local, cloud-free firmware work for the **CG721** battery IP camera
 (Ingenic T31ZL + GC2063, HiSilicon Hi3861L Wi-Fi, stock "addx"/VicoHome cloud).
