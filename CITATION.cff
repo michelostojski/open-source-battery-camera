@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "An open-source battery camera: Thingino firmware on the CG721"
+authors:
+  - family-names: Ostojski
+    given-names: Michel
+version: "1.0"
+date-released: "2026-12-17"
+doi: 10.5281/zenodo.25319683
+license: MIT
+repository-code: "https://github.com/michelostojski/open-source-battery-camera"
+keywords:
+  - open source
+  - battery camera
+  - Thingino
+  - firmware
+  - Ingenic T31ZL
+  - Hi3861L

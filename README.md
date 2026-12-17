@@ -1,5 +1,7 @@
 # An open-source battery camera
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319682.svg)](https://doi.org/10.5281/zenodo.25319682)
+
 **It sleeps, wakes on motion and records, with no vendor cloud.
 Built with Thingino on the CG721 — to our knowledge, the first battery
 camera running open-source firmware.**
@@ -201,6 +203,18 @@ Add `mqtt_camera.yaml`, mount the clips folder (`network_storage.md`), and add
 - `camera/app.sh`: `MQTT=` (broker IP), `RECV=` (receiver IP), `MQTT_USER` /
   **`MQTT_PASS`** (the password is redacted to `CHANGE_ME` — set your own).
 - IP addresses throughout are examples (`192.168.1.50` host, `.52` HA) — adjust.
+
+## How to cite
+
+Version 1.0 of this repository is archived on Zenodo:
+
+> Ostojski, M. (2026). *An open-source battery camera: Thingino firmware on
+> the CG721* (Version 1.0) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.25319683
+
+That DOI is the snapshot of commit `414f372`. The DOI
+[10.5281/zenodo.25319682](https://doi.org/10.5281/zenodo.25319682) always
+resolves to the latest archived version.
 
 ## Credits & disclaimer
 
