@@ -17,6 +17,10 @@ archiving, all on the LAN), or replace it entirely with a full **Thingino** port
 > Path B of this repository is a worked case on exactly that design
 > (T31 + Hi3861L). See [Thingino on battery](#thingino-on-battery-path-b).
 
+> **What is open.** The firmware, build and tools are open source. The
+> hardware is a commercial camera, and two parts remain closed: Ingenic's
+> video libraries and the firmware inside the Hi3861L Wi-Fi chip.
+
 > **Status:** working on one unit, shared as a reference/draft. Flashing a camera
 > can brick it. Read [`docs/FIRMWARE.md`](docs/FIRMWARE.md) and keep a full flash
 > dump + an SPI programmer before you touch anything. No vendor binaries or
@@ -51,14 +55,14 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the data-flow diagram.
 The firmware source is a branch of a Thingino fork, kept separate from this
 repository:
 
-| | |
+| Item | Value |
 |---|---|
 | Repository | https://github.com/michelostojski/thingino-firmware |
 | Branch | `cg721-assisted` |
 | Head commit | `b2a14d3725418c59412380f42ba6f1807217632b` |
 | Thingino base | `e189a3ad6e32c24582b5ca0a93d28019e9364b26` |
 | Commits on top of the base | 116 |
-| Board name | `ostingo_l2_t31l_hi3881` |
+| Board name | `ostingo_l2_t31l_hi3881` (the name predates the chip identification as T31ZL + Hi3861L) |
 | Buildroot revision | `2c96a67d9ba53dc152dce72e8ff08b5078a77b8c` (recorded in the branch) |
 
 ### What the branch contains
